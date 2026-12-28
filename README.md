@@ -16,7 +16,7 @@
 
 ### `andrXco@github ~ $ ./connect.sh`
 
-[![GitHub de andrXco](./assets/github-badge.svg?v=split)](https://github.com/andrXco)
+[![andrXco en GitHub](./assets/github-badge.svg?v=split)](https://github.com/andrXco)
 [![Website de Andrés Cortés](./assets/website-badge.svg?v=split)](https://andrescortes.vercel.app/)
 [![LinkedIn de Andrés Cortés](./assets/linkedin-badge-tight.svg?v=split)](https://www.linkedin.com/in/andrescortes1/)
 
