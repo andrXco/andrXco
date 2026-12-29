@@ -18,7 +18,7 @@
 
 [![andrXco en GitHub](./assets/github-badge.svg?v=split)](https://github.com/andrXco)
 [![Website](./assets/website-badge.png?v=larger-text)](https://andrescortes.vercel.app/)
-[![Andrés Cortés en LinkedIn](./assets/linkedin-badge.svg?v=split)](https://www.linkedin.com/in/andrescortes1/)
+[![Andrés en LinkedIn](./assets/linkedin-badge.svg?v=split)](https://www.linkedin.com/in/andrescortes1/)
 
 </div>
 
