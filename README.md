@@ -16,9 +16,9 @@
 
 ### `andrXco@github ~ $ ./connect.sh`
 
-[![andrXco en GitHub](./assets/github-badge.svg?v=split)](https://github.com/andrXco)
-[![Website de Andrés Cortés](./assets/website-badge.svg?v=split)](https://andrescortes.vercel.app/)
-[![LinkedIn de Andrés Cortés](./assets/linkedin-badge-tight.svg?v=split)](https://www.linkedin.com/in/andrescortes1/)
+[![GitHub](https://img.shields.io/badge/GitHub-andrXco-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andrXco)
+[![Website](https://img.shields.io/badge/Website-%20-f6f8fa?style=for-the-badge&logo=googlechrome&logoColor=24292f)](https://andrescortes.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andr%C3%A9s%20Cort%C3%A9s-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrescortes1/)
 
 </div>
 
