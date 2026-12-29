@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="197" height="28" viewBox="0 0 197 28" role="img" aria-labelledby="title">
+  <title id="title">Website</title>
+  <rect width="197" height="28" fill="#fff"/>
+  <rect width="42" height="28" fill="#f0f2f4"/>
+  <image x="7" y="0" width="28" height="28" href="profile-logo-ac-badge.png"/>
+  <text x="119.5" y="18" text-anchor="middle" fill="#24292f" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="11" font-weight="700">Website</text>
+</svg>
